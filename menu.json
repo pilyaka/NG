@@ -782,6 +782,27 @@
    "portions": 6,
    "addedBy": "Mikhail-san Shimada",
    "ts": 1796384933562
+  },
+  {
+   "id": "tyfgigz7",
+   "name": "О",
+   "tag": "hot",
+   "servings": 4,
+   "time": "",
+   "source": "",
+   "image": "",
+   "ings": [
+    {
+     "q": 9,
+     "u": "г",
+     "name": "Креветки"
+    }
+   ],
+   "steps": [],
+   "inMenu": false,
+   "portions": 4,
+   "addedBy": "Юля",
+   "ts": 1796389429565
   }
  ],
  "shop": {}
