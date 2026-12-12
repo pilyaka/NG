@@ -109,6 +109,16 @@
    "amount": 9200,
    "date": "2026-12-09",
    "note": ""
+  },
+  {
+   "id": "82gnksb",
+   "ts": 1797088065031,
+   "type": "in",
+   "goalId": "g1",
+   "personId": "bsxvs60",
+   "amount": 9127,
+   "date": "2026-12-12",
+   "note": ""
   }
  ]
 }
