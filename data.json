@@ -129,6 +129,16 @@
    "amount": 40,
    "date": "2026-12-12",
    "note": ""
+  },
+  {
+   "id": "n078n4o",
+   "ts": 1797272094156,
+   "type": "in",
+   "goalId": "hiaagk8",
+   "personId": "uh39hqc",
+   "amount": 3000,
+   "date": "2026-12-14",
+   "note": ""
   }
  ]
 }
