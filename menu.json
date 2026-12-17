@@ -239,9 +239,9 @@
   },
   "яйца": {
    "name": "Яйца",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
+   "packQ": 1,
+   "packU": "шт",
+   "packLabel": "1",
    "price": 130,
    "dept": null
   },
