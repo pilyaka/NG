@@ -215,9 +215,9 @@
   },
   "кофе 3 в 1": {
    "name": "Кофе 3 в 1",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
+   "packQ": 1,
+   "packU": "уп.",
+   "packLabel": "Упаковка",
    "price": null,
    "dept": null
   },
