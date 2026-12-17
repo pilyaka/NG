@@ -271,9 +271,9 @@
   },
   "сметана": {
    "name": "Сметана",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
+   "packQ": 300,
+   "packU": "г",
+   "packLabel": "300г",
    "price": 100,
    "dept": null
   },
