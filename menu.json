@@ -279,9 +279,9 @@
   },
   "твердый сыр": {
    "name": "Твердый сыр",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
+   "packQ": 200,
+   "packU": "г",
+   "packLabel": "200г",
    "price": 300,
    "dept": null
   },
