@@ -207,9 +207,9 @@
   },
   "мандарины": {
    "name": "Мандарины",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
+   "packQ": 1,
+   "packU": "кг",
+   "packLabel": "1 кг",
    "price": 185,
    "dept": null
   },
