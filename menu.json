@@ -263,9 +263,9 @@
   },
   "шампиньоны": {
    "name": "Шампиньоны",
-   "packQ": 300,
+   "packQ": 250,
    "packU": "г",
-   "packLabel": "300г",
+   "packLabel": "250г",
    "price": null,
    "dept": null
   },
