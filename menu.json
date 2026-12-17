@@ -255,9 +255,9 @@
   },
   "курица": {
    "name": "Курица",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
+   "packQ": 700,
+   "packU": "г",
+   "packLabel": "700г",
    "price": 550,
    "dept": null
   },
