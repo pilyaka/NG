@@ -662,7 +662,7 @@
     }
    ],
    "steps": [],
-   "inMenu": false,
+   "inMenu": true,
    "portions": 20,
    "addedBy": "Лиза",
    "ts": 1795792225877
