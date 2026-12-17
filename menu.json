@@ -223,9 +223,9 @@
   },
   "ветчина нарезка": {
    "name": "Ветчина (Нарезка)",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
+   "packQ": 1,
+   "packU": "уп.",
+   "packLabel": "Упаковка",
    "price": 250,
    "dept": null
   },
