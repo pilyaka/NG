@@ -287,9 +287,9 @@
   },
   "оливковое масло": {
    "name": "Оливковое масло",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
+   "packQ": 1,
+   "packU": "шт",
+   "packLabel": "1",
    "price": 260,
    "dept": null
   }
