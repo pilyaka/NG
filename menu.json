@@ -292,6 +292,14 @@
    "packLabel": "1 л",
    "price": 260,
    "dept": null
+  },
+  "рыба": {
+   "name": "Рыба",
+   "packQ": null,
+   "packU": "",
+   "packLabel": "",
+   "price": null,
+   "dept": null
   }
  },
  "recipes": [
@@ -782,6 +790,30 @@
    "portions": 6,
    "addedBy": "Mikhail-san Shimada",
    "ts": 1796384933562
+  },
+  {
+   "id": "hlm3q1ms",
+   "name": "Любая рыба в духовке",
+   "tag": "hot",
+   "servings": 4,
+   "time": "90",
+   "source": "",
+   "image": "",
+   "ings": [
+    {
+     "q": 2,
+     "u": "шт",
+     "name": "Рыба"
+    }
+   ],
+   "steps": [
+    "Для стейка с лососем: https://1000.menu/cooking/17649-krasnaya-ryba-v-folge-zapechennaya-v-duxovke-s-limonom",
+    "Для Дорадо: https://www.russianfood.com/recipes/recipe.php?rid=148199"
+   ],
+   "inMenu": false,
+   "portions": 4,
+   "addedBy": "Mikhail-san Shimada",
+   "ts": 1797748058062
   }
  ],
  "shop": {}
