@@ -300,6 +300,38 @@
    "packLabel": "",
    "price": null,
    "dept": null
+  },
+  "кальмар": {
+   "name": "Кальмар",
+   "packQ": null,
+   "packU": "",
+   "packLabel": "",
+   "price": null,
+   "dept": null
+  },
+  "огурец": {
+   "name": "Огурец",
+   "packQ": null,
+   "packU": "",
+   "packLabel": "",
+   "price": null,
+   "dept": null
+  },
+  "лук": {
+   "name": "Лук",
+   "packQ": null,
+   "packU": "",
+   "packLabel": "",
+   "price": null,
+   "dept": null
+  },
+  "яйцо": {
+   "name": "Яйцо",
+   "packQ": null,
+   "packU": "",
+   "packLabel": "",
+   "price": null,
+   "dept": null
   }
  },
  "recipes": [
@@ -814,6 +846,54 @@
    "portions": 4,
    "addedBy": "Mikhail-san Shimada",
    "ts": 1797748058062
+  },
+  {
+   "id": "dn1sq5hz",
+   "name": "Салат с кальмарами",
+   "tag": "salad",
+   "servings": 4,
+   "time": "",
+   "source": "https://lifehacker.ru/14-salatov-s-kalmarami/?ysclid=mxx72ofdiz7094691",
+   "image": "",
+   "ings": [
+    {
+     "q": 2,
+     "u": "шт",
+     "name": "Кальмар"
+    },
+    {
+     "q": 2,
+     "u": "шт",
+     "name": "Огурец"
+    },
+    {
+     "q": 1,
+     "u": "шт",
+     "name": "Лук"
+    },
+    {
+     "q": 2,
+     "u": "ст. л.",
+     "name": "Сметана"
+    },
+    {
+     "q": 2,
+     "u": "шт",
+     "name": "Яйцо"
+    },
+    {
+     "q": null,
+     "u": "по вкусу",
+     "name": "Соль перец"
+    }
+   ],
+   "steps": [
+    "https://lifehacker.ru/14-salatov-s-kalmarami/?ysclid=mxx72ofdiz7094691"
+   ],
+   "inMenu": false,
+   "portions": 4,
+   "addedBy": "Mikhail-san Shimada",
+   "ts": 1797852864514
   }
  ],
  "shop": {}
