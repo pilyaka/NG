@@ -303,34 +303,34 @@
   },
   "кальмар": {
    "name": "Кальмар",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
-   "price": null,
+   "packQ": 500,
+   "packU": "г",
+   "packLabel": "500г",
+   "price": 400,
    "dept": null
   },
   "огурец": {
    "name": "Огурец",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
-   "price": null,
+   "packQ": 1,
+   "packU": "кг",
+   "packLabel": "1 кг",
+   "price": 300,
    "dept": null
   },
   "лук": {
    "name": "Лук",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
-   "price": null,
+   "packQ": 1,
+   "packU": "кг",
+   "packLabel": "1 кг",
+   "price": 60,
    "dept": null
   },
   "яйцо": {
    "name": "Яйцо",
-   "packQ": null,
-   "packU": "",
-   "packLabel": "",
-   "price": null,
+   "packQ": 10,
+   "packU": "шт",
+   "packLabel": "10 шт",
+   "price": 110,
    "dept": null
   }
  },
@@ -857,18 +857,18 @@
    "image": "",
    "ings": [
     {
-     "q": 2,
-     "u": "шт",
+     "q": 200,
+     "u": "г",
      "name": "Кальмар"
     },
     {
-     "q": 2,
-     "u": "шт",
+     "q": 250,
+     "u": "г",
      "name": "Огурец"
     },
     {
-     "q": 1,
-     "u": "шт",
+     "q": 100,
+     "u": "г",
      "name": "Лук"
     },
     {
