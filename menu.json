@@ -327,10 +327,10 @@
   },
   "яйцо": {
    "name": "Яйцо",
-   "packQ": 10,
-   "packU": "шт",
-   "packLabel": "10 шт",
-   "price": 110,
+   "packQ": null,
+   "packU": "",
+   "packLabel": "",
+   "price": null,
    "dept": null
   }
  },
